@@ -1,0 +1,9 @@
+{
+  "robot_ip": "SET_ROBOT_IP",
+  "port": 9559,
+  "map_path": "SET_PATH_RETURNED_BY_SAVE_EXPLORATION",
+  "pc3_start_guess_xy": null,
+  "pc8_target_xy": null,
+  "max_xy_uncertainty_m": null,
+  "motion_enabled": false
+}
